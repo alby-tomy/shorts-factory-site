@@ -1,0 +1,41 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shorts Factory</title>
+<style>
+ body{max-width:44rem;margin:0 auto;padding:2.5rem 1.25rem;
+      font:16px/1.65 system-ui,-apple-system,Segoe UI,sans-serif;color:#1a1a1a}
+ h1{font-size:2rem;margin-bottom:.25rem}
+ .sub{color:#666;margin-top:0}
+ ul{padding-left:1.2rem}
+ a{color:#0b5c6b}
+ @media(prefers-color-scheme:dark){
+   body{background:#111;color:#e8e8e8}.sub{color:#999}a{color:#7ccbdc}
+ }
+</style>
+
+<h1>Shorts Factory</h1>
+<p class="sub">A personal tool for producing and publishing short animated videos.</p>
+
+<p>
+  Shorts Factory writes, renders and publishes short animated videos to a single
+  YouTube channel owned by its operator. It runs on the operator's own machine
+  and on a private scheduled job.
+</p>
+
+<h2>What it does</h2>
+<ul>
+  <li>Writes short scripts around a fixed cast of characters</li>
+  <li>Generates a voiceover and word-synchronised captions</li>
+  <li>Draws each scene and assembles a vertical video with ffmpeg</li>
+  <li>Uploads the result to the operator's own YouTube channel</li>
+</ul>
+
+<h2>Scope of access</h2>
+<p>
+  The app uses Google OAuth solely to upload to, and read public statistics
+  from, the operator's own channel. It has no other users and processes no
+  other person's data.
+</p>
+
+<p><a href="privacy.html">Privacy policy</a></p>
